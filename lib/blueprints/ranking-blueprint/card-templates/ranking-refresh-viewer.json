@@ -176,17 +176,17 @@
               {
                 "showWhen": "item.status === 'STARTED'",
                 "text": "{{ item.status }}",
-                "colour": "warning"
+                "color": "warning"
               },
               {
                 "showWhen": "item.status === 'ENDED'",
                 "text": "{{ item.status }}",
-                "colour": "good"
+                "color": "good"
               },
               {
                 "showWhen": "!['STARTED', 'ENDED'].includes(item.status)",
                 "text": "{{ item.status }}",
-                "colour": "standard"
+                "color": "standard"
               }
             ],
             "label": "{{ item.key }}",
