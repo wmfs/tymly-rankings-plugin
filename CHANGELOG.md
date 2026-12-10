@@ -1,3 +1,30 @@
+## [1.48.1](https://github.com/wmfs/tymly-rankings-plugin/compare/v1.48.0...v1.48.1) (2026-12-10)
+
+### Bug Fix(es) :bug:
+
+* use color on list badges [sc-34967] ([#1070](https://github.com/wmfs/tymly-rankings-plugin/issues/1070)) ([a02f125](https://github.com/wmfs/tymly-rankings-plugin/commit/a02f125045933a61e9fc3966fea0464e221d393b))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1057](https://github.com/wmfs/tymly-rankings-plugin/issues/1057)) ([dd69094](https://github.com/wmfs/tymly-rankings-plugin/commit/dd6909447eae5e92d27ba68a66d84882915ef826))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1058](https://github.com/wmfs/tymly-rankings-plugin/issues/1058)) ([51f8f43](https://github.com/wmfs/tymly-rankings-plugin/commit/51f8f437a8159a4a91c49d1525be190213418aaa))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1061](https://github.com/wmfs/tymly-rankings-plugin/issues/1061)) ([9d142a3](https://github.com/wmfs/tymly-rankings-plugin/commit/9d142a302de39da9dd02f4646ce16df9caf33189))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1063](https://github.com/wmfs/tymly-rankings-plugin/issues/1063)) ([eac9544](https://github.com/wmfs/tymly-rankings-plugin/commit/eac9544888c3748cbeb4987292a95141f6b6eca9))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#1064](https://github.com/wmfs/tymly-rankings-plugin/issues/1064)) ([0e882a1](https://github.com/wmfs/tymly-rankings-plugin/commit/0e882a1d9e5a6546020fc7aa2196a91a9376260f))
+* **deps-dev:** update dependency @wmfs/tymly to v1.326.0 ([#1059](https://github.com/wmfs/tymly-rankings-plugin/issues/1059)) ([1fbc975](https://github.com/wmfs/tymly-rankings-plugin/commit/1fbc9759bd25c4d956d8104470566554dc339853))
+* **deps-dev:** update dependency @wmfs/tymly to v1.327.0 ([#1060](https://github.com/wmfs/tymly-rankings-plugin/issues/1060)) ([2fdb4d8](https://github.com/wmfs/tymly-rankings-plugin/commit/2fdb4d84d6c63f36f3af199b121336e8149d8782))
+* **deps-dev:** update dependency @wmfs/tymly to v1.328.1 ([#1062](https://github.com/wmfs/tymly-rankings-plugin/issues/1062)) ([79cef93](https://github.com/wmfs/tymly-rankings-plugin/commit/79cef932c3012778cf0bc52cbd9bfcbb988d690d))
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#1069](https://github.com/wmfs/tymly-rankings-plugin/issues/1069)) ([1bb3ef6](https://github.com/wmfs/tymly-rankings-plugin/commit/1bb3ef66315bb6def6622da352512f883eb45bb5))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.356.0 ([#1065](https://github.com/wmfs/tymly-rankings-plugin/issues/1065)) ([55fb522](https://github.com/wmfs/tymly-rankings-plugin/commit/55fb522173aa4d6262c30d0fde7dafc98962f0b8))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.357.0 ([#1067](https://github.com/wmfs/tymly-rankings-plugin/issues/1067)) ([7dfdbc1](https://github.com/wmfs/tymly-rankings-plugin/commit/7dfdbc134f74a96d316217fddb27aa0ba57140ed))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#1071](https://github.com/wmfs/tymly-rankings-plugin/issues/1071)) ([68b655d](https://github.com/wmfs/tymly-rankings-plugin/commit/68b655d14d65aa6b8b88c2bae3ba902dce57c439))
+* **deps-dev:** update dependency semantic-release to v26 ([#1072](https://github.com/wmfs/tymly-rankings-plugin/issues/1072)) ([b07dc93](https://github.com/wmfs/tymly-rankings-plugin/commit/b07dc939cd7787deab2b4131260ba2a04228b46d))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([0f0dbb4](https://github.com/wmfs/tymly-rankings-plugin/commit/0f0dbb44981689426bcf3cf17dae30a93b767941))
+* use wmfs/tymly-ci@1 [sc-34622] ([#1068](https://github.com/wmfs/tymly-rankings-plugin/issues/1068)) ([c93efb0](https://github.com/wmfs/tymly-rankings-plugin/commit/c93efb027fd683baf131c521ad774f4c20abc63a))
+
 ## [1.48.0](https://github.com/wmfs/tymly-rankings-plugin/compare/v1.47.0...v1.48.0) (2026-11-02)
 
 ### Build system dependencies :hammer:
