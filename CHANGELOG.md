@@ -1,3 +1,14 @@
+## [1.49.0](https://github.com/wmfs/tymly-rankings-plugin/compare/v1.48.1...v1.49.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-35436] badge renamed tags ([#1075](https://github.com/wmfs/tymly-rankings-plugin/issues/1075)) ([4c8e5ee](https://github.com/wmfs/tymly-rankings-plugin/commit/4c8e5eee402e6336103f383b37fd65a3535b10ec))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly to v1.337.0 ([#1074](https://github.com/wmfs/tymly-rankings-plugin/issues/1074)) ([3212480](https://github.com/wmfs/tymly-rankings-plugin/commit/3212480c8b718d4f2826281dd1f7e839a7ebede5))
+* **deps-dev:** update devdependencies (non-major) ([#1073](https://github.com/wmfs/tymly-rankings-plugin/issues/1073)) ([bd28c0a](https://github.com/wmfs/tymly-rankings-plugin/commit/bd28c0afc9f2e1ba46d9dada1a3f39738d85d1c8))
+
 ## [1.48.1](https://github.com/wmfs/tymly-rankings-plugin/compare/v1.48.0...v1.48.1) (2026-12-10)
 
 ### Bug Fix(es) :bug:
