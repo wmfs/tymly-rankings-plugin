@@ -1,3 +1,9 @@
+## [1.50.0](https://github.com/wmfs/tymly-rankings-plugin/compare/v1.49.0...v1.50.0) (2026-12-22)
+
+### New Feature(s) :rocket:
+
+* [sc-35263] Rename Action.ApiLookup to Action.Execute; gallery examples of each use ([#1076](https://github.com/wmfs/tymly-rankings-plugin/issues/1076)) ([f9ce80a](https://github.com/wmfs/tymly-rankings-plugin/commit/f9ce80a41035cf01ea14729ea070450c9d6731a4))
+
 ## [1.49.0](https://github.com/wmfs/tymly-rankings-plugin/compare/v1.48.1...v1.49.0) (2026-12-21)
 
 ### New Feature(s) :rocket:
