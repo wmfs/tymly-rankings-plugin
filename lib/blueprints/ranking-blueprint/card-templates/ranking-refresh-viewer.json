@@ -150,7 +150,7 @@
               "text": "{{ data.totalHits || 0 }} result{{ data.totalHits === 1 ? '' : 's' }}"
             },
             {
-              "type": "Action.ApiLookup",
+              "type": "Action.Execute",
               "title": "Search",
               "stateMachineName": "wmfs_rankingRefreshSearch_1_0",
               "input": {
